@@ -39,6 +39,18 @@
 .gallery{display:grid;gap:12px;margin-top:26px;grid-template-columns:1fr 1fr}
 .gallery figure{margin:0}.gallery figcaption{font-size:14px;color:var(--muted);margin-top:6px}
 @media(max-width:600px){.gallery{grid-template-columns:1fr}}
+.notice{display:flex;gap:10px;align-items:flex-start;margin:0 0 14px;padding:12px 14px;border-radius:12px;background:#FFF8EC;border:1px solid #F3DDB1;color:#7A4B00;font-size:14.5px;line-height:1.4}
+.price-box .notice{margin:14px 0 0}
+.row2{display:grid;gap:10px;grid-template-columns:1fr}
+.field select{width:100%;font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.slots .chip span{text-align:center;padding:10px 4px;font-size:14px}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;margin:4px 0 14px;cursor:pointer}
+.check input{width:20px;height:20px;margin-top:1px;flex:none;accent-color:var(--blue)}
+.onco{margin-top:26px;padding:22px;border-radius:var(--r);background:#fff;border:1.5px dashed var(--blue)}
+.onco h3{margin:0 0 8px;font-size:19px;font-weight:800;color:var(--navy)}
+.onco p{margin:0 0 8px;color:var(--muted)}
+.onco ul{margin:0 0 8px;padding-left:20px;color:var(--muted)}
 .warn{margin-top:22px;background:#FFF8EC;border:1px solid #F3DDB1;border-radius:14px;padding:14px 16px;color:#7A4B00;font-size:15px}
 </style>
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init","1644724173966351");fbq("track","PageView");</script>
@@ -111,6 +123,12 @@
     <p class="lead" data-i18n="list_lead"></p>
     <div class="faq-list" id="groups"></div>
     <p class="total" data-i18n="list_total"></p>
+    <div class="onco" id="onko">
+      <h3 data-i18n="onco_h3"></h3>
+      <p data-i18n="onco_p1"></p>
+      <ul data-i18n-plain="onco_items"></ul>
+      <p data-i18n="onco_p2"></p>
+    </div>
   </div>
 </section>
 
@@ -133,6 +151,7 @@
         <b data-i18n="price_t"></b>
         <div class="price">890 000 <small data-i18n="sum"></small></div>
         <ul data-i18n-plain="price_items"></ul>
+        <div class="notice"><span>⏰</span><span data-i18n="notice"></span></div>
       </div>
     </div>
     <div class="consult-photo"><img src="img/qon-olish-900.webp" srcset="img/qon-olish-900.webp 900w, img/qon-olish-1400.webp 1400w" sizes="(min-width:960px) 45vw, 100vw" alt="" data-i18n-alt="lab_alt" loading="lazy" width="900" height="600"></div>
@@ -157,6 +176,7 @@
     <div class="form" id="form-box">
       <form id="lead-form" novalidate>
         <div class="alert" id="form-alert" role="alert"></div>
+        <div class="notice"><span>⏰</span><span data-i18n="notice"></span></div>
         <div class="field" id="f-name">
           <label for="name" data-i18n="f_name"></label>
           <input id="name" name="name" autocomplete="name" maxlength="80" required>
@@ -171,6 +191,15 @@
           <legend data-i18n="f_problem"></legend>
           <div class="chips pills" id="problem-chips"></div>
         </fieldset>
+        <div class="field">
+          <label for="date" data-i18n="f_date"></label>
+          <select id="date" name="date"></select>
+        </div>
+        <fieldset class="field">
+          <legend data-i18n="f_slot"></legend>
+          <div class="chips slots" id="slot-chips"></div>
+        </fieldset>
+        <label class="check"><input type="checkbox" id="onco" name="onco"><span data-i18n="f_onco"></span></label>
         <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
         <button class="btn btn-primary" type="submit" id="submit" data-i18n="f_submit"></button>
         <p class="note" data-i18n="f_note"></p>
@@ -209,6 +238,6 @@
   <a class="btn btn-primary" href="#yozilish" data-i18n="cta"></a>
 </div>
 
-<script src="checkup.js"></script>
+<script src="checkup.js?v=3"></script>
 </body>
 </html>

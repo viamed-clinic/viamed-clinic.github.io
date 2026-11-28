@@ -35,10 +35,20 @@
     { uz: 'UZI', ru: 'УЗИ', items: ['1 ta UZI tekshiruvi|1 УЗИ-исследование'] }
   ]
 
+  var SLOTS = ['08–09', '09–10', '10–11', '11–12']
   var PROBLEM_KEYS = ['parents', 'prevent', 'sugar', 'heart', 'digest', 'fatigue', 'other']
   var C = {
     uz: {
       meta_title: 'VIAMED Check-up 360',
+      notice: 'Tahlillar ertalab och qoringa topshiriladi, har kungi ertalabki joylar soni cheklangan — oldindan yozilishni tavsiya qilamiz.',
+      f_date: 'Qaysi kuni kelish qulay? (ixtiyoriy)', d_any: 'Operator bilan kelishaman',
+      f_slot: 'Qaysi vaqtda? (ixtiyoriy)',
+      f_onco: 'Onko-skrining qo\'shimchasi haqida ham ma\'lumot olmoqchiman',
+      wd: ['Yak', 'Du', 'Se', 'Chor', 'Pay', 'Ju', 'Sha'], mon: ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentabr', 'oktabr', 'noyabr', 'dekabr'],
+      onco_h3: '🎗 Qo\'shimcha: Onko-skrining (ixtiyoriy)',
+      onco_p1: 'Xohlasangiz, Check-up 360 ga quyidagilarni qo\'shish mumkin:',
+      onco_items: ['Onkomarkerlar — jinsingiz va yoshingizga qarab (masalan, PSA, CA-125, CA 15-3, CA 19-9, RAE)', 'Irsiy saraton xavfini ko\'rsatuvchi genetik test (BRCA1/BRCA2)'],
+      onco_p2: 'Ochig\'ini aytamiz: onkomarkerlar kasallikni aniq bashorat qilmaydi, lekin shifokor talqinida erta aniqlashga yordam beradi. Genetik test esa oilada irsiy xavf bor-yo\'qligini ko\'rsatadi. Sizga qaysilari mosligini va narxini shifokorimiz aytadi.',
       par_alt: 'Farzandlar keksa ota-onasi bilan',
       lab_alt: 'Hamshira tahlil uchun qon olmoqda',
       par_eyebrow: 'Ota-onangiz uchun',
@@ -109,7 +119,7 @@
       f_name: 'Ismingiz', e_name: 'Ismingizni yozing',
       f_phone: 'Telefon raqamingiz', e_phone: 'Raqamni to\'liq yozing',
       f_problem: 'Nima sababdan tekshirilmoqchisiz? (ixtiyoriy)',
-      problems: ['Ota-onam uchun (55+)', 'Profilaktika', 'Qand, diabet', 'Yurak, bosim', 'Oshqozon-ichak, jigar', 'Holsizlik, charchoq', 'Boshqa'],
+      problems: ['Ota-onam uchun', 'Profilaktika', 'Qand, diabet', 'Yurak, bosim', 'Oshqozon-ichak, jigar', 'Holsizlik, charchoq', 'Boshqa'],
       f_submit: 'Yozilish', f_sending: 'Yuborilmoqda…',
       f_note: 'Ma\'lumotlaringiz faqat qabulga yozish uchun ishlatiladi.',
       e_send: 'Yuborib bo\'lmadi. Iltimos, qayta urinib ko\'ring yoki qo\'ng\'iroq qiling.',
@@ -124,6 +134,15 @@
     },
     ru: {
       meta_title: 'VIAMED Check-up 360',
+      notice: 'Анализы сдаются утром натощак, количество утренних мест каждый день ограничено — рекомендуем записаться заранее.',
+      f_date: 'Какой день удобен? (необязательно)', d_any: 'Согласую с оператором',
+      f_slot: 'Во сколько? (необязательно)',
+      f_onco: 'Хочу узнать и про дополнительный онко-скрининг',
+      wd: ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'], mon: ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'],
+      onco_h3: '🎗 Дополнительно: онко-скрининг (по желанию)',
+      onco_p1: 'По желанию к Check-up 360 можно добавить:',
+      onco_items: ['Онкомаркеры — с учётом пола и возраста (например, ПСА, СА-125, СА 15-3, СА 19-9, РЭА)', 'Генетический тест на наследственный риск рака (BRCA1/BRCA2)'],
+      onco_p2: 'Честно: онкомаркеры не предсказывают болезнь точно, но в оценке врача помогают раннему выявлению. Генетический тест показывает, есть ли наследственный риск в семье. Что подходит именно вам и сколько это стоит, подскажет наш врач.',
       par_alt: 'Взрослые дети с пожилыми родителями',
       lab_alt: 'Медсестра берёт кровь на анализ',
       par_eyebrow: 'Для ваших родителей',
@@ -194,7 +213,7 @@
       f_name: 'Ваше имя', e_name: 'Напишите имя',
       f_phone: 'Номер телефона', e_phone: 'Введите номер полностью',
       f_problem: 'Почему хотите провериться? (необязательно)',
-      problems: ['Для родителей 55+', 'Профилактика', 'Сахар, диабет', 'Сердце, давление', 'ЖКТ, печень', 'Слабость, усталость', 'Другое'],
+      problems: ['Для родителей', 'Профилактика', 'Сахар, диабет', 'Сердце, давление', 'ЖКТ, печень', 'Слабость, усталость', 'Другое'],
       f_submit: 'Записаться', f_sending: 'Отправляем…',
       f_note: 'Ваши данные используются только для записи на приём.',
       e_send: 'Не удалось отправить. Попробуйте ещё раз или позвоните нам.',
@@ -249,6 +268,16 @@
     $('gallery').innerHTML = t('gallery').map(function (g) { return '<figure class="photo-fig"><div class="photo"><img src="img/' + g[0] + '-900.webp" alt="" loading="lazy" width="900" height="600"></div><figcaption>' + esc(g[1]) + '</figcaption></figure>' }).join('')
     $('steps').innerHTML = t('steps').map(function (s) { return '<li><b>' + esc(s[0]) + '</b><span>' + esc(s[1]) + '</span></li>' }).join('')
     $('faq').innerHTML = t('faq').map(function (f) { return '<details><summary>' + esc(f[0]) + '</summary><p>' + esc(f[1]) + '</p></details>' }).join('')
+    var ds = $('date'), dcur = ds.value, opts = '<option value="">' + esc(t('d_any')) + '</option>'
+    for (var i = 1, n = 0; n < 14 && i < 20; i++) {
+      var d = new Date(Date.now() + i * 864e5); if (d.getDay() === 0) continue; n++
+      var iso = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2)
+      var lbl = t('wd')[d.getDay()] + ', ' + d.getDate() + ' ' + t('mon')[d.getMonth()]
+      opts += '<option value="' + iso + '"' + (iso === dcur ? ' selected' : '') + '>' + esc(lbl) + '</option>'
+    }
+    ds.innerHTML = opts
+    var sc = $('slot-chips'), scur = (sc.querySelector('input:checked') || {}).value
+    sc.innerHTML = SLOTS.map(function (k) { return '<label class="chip"><input type="radio" name="slot" value="' + k + '"' + (k === scur ? ' checked' : '') + '><span>' + k.replace('–', ':00–') + ':00</span></label>' }).join('')
     var chips = $('problem-chips'), cur = (chips.querySelector('input:checked') || {}).value
     chips.innerHTML = PROBLEM_KEYS.map(function (k, i) {
       return '<label class="chip"><input type="radio" name="problem" value="' + k + '"' + (k === cur ? ' checked' : '') + '><span>' + esc(t('problems')[i]) + '</span></label>'
@@ -281,6 +310,7 @@
       body: JSON.stringify({
         name: name, phone: '+998' + d, plan: 'checkup',
         problem: (form.querySelector('input[name=problem]:checked') || {}).value || '',
+        date: $('date').value, slot: (form.querySelector('input[name=slot]:checked') || {}).value || '', onco: $('onco').checked,
         source: utm.source, campaign: utm.campaign, content: utm.content, website: form.website.value
       })
     }).then(function (r) {
