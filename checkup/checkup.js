@@ -32,7 +32,7 @@
     { uz: 'Infeksiyalar va parazitlar', ru: 'Инфекции и паразиты', items: ['Сифилис (RW), экспресс-тест', 'ВИЧ, экспресс-тест', 'Гепатит C', 'Гепатит B', 'Аскариды', 'Лямблии'] },
     { uz: 'Siydik tahlillari', ru: 'Анализы мочи', items: ['Общий анализ мочи (ОАМ)', 'Глюкоза в моче', 'Креатинин в моче', 'Анализ мочи по Нечипоренко', 'Кальций в моче', 'Микроальбумин в моче'] },
     { uz: 'Andrologiya va surtmalar', ru: 'Андрология и мазки', items: ['Спермограмма', 'Спермограмма по ВОЗ', 'Мазок'] },
-    { uz: 'UZI', ru: 'УЗИ', items: ['1 ta UZI tekshiruvi|1 УЗИ-исследование'] }
+    { uz: 'UZI', ru: 'УЗИ', count: { uz: '2 soha', ru: '2 зоны' }, items: ['UZI — o\'zingiz tanlagan 2 ta soha|УЗИ — 2 зоны на ваш выбор'] }
   ]
 
   var SLOTS = ['08–09', '09–10', '10–11', '11–12']
@@ -58,16 +58,16 @@
       par_gift: 'Ota-onangizga eng qadrli sovg\'a — sog\'lig\'iga e\'tibor 💙',
       par_cta: 'Ota-onamni yozdirish',
       gallery: [['uzi', 'UZI tekshiruvi — o\'sha tashrifning o\'zida'], ['natija', 'Natijalarni shifokorga ko\'rsatib, kerak bo\'lsa davom ettirasiz']],
-      v_parents: { badge: 'Ota-onangiz uchun g\'amxo\'rlik', h1: 'Ota-onangiz sog\'lig\'ini <em>vaqtida tekshirtiring</em>', sub: '55 yoshdan keyin ko\'p muammolar uzoq vaqt sezilmay kechadi. VIAMED Check-up 360: 75 ta tahlil va 1 ta UZI bitta tashrifda — 890 000 so\'m.', cta: 'Ota-onamni yozdirish' },
+      v_parents: { badge: 'Ota-onangiz uchun g\'amxo\'rlik', h1: 'Ota-onangiz sog\'lig\'ini <em>vaqtida tekshirtiring</em>', sub: '55 yoshdan keyin ko\'p muammolar uzoq vaqt sezilmay kechadi. VIAMED Check-up 360: 75 ta tahlil, 2 sohaga UZI va onko-tekshiruv bitta tashrifda — 890 000 so\'m.', cta: 'Ota-onamni yozdirish' },
       photo_alt: 'Jamoliddin Jalolovich, VIAMED',
       doc_name: 'Jamoliddin Jalolovich',
       doc_role: 'VIAMED klinikasi, 20 yildan ortiq tajriba',
-      badge: '75 ta tahlil + 1 ta UZI',
+      badge: '75 ta tahlil + 2 sohaga UZI',
       h1: 'VIAMED Check-up 360 — <em>organizmingizni har tomonlama</em> tekshirib oling',
       sub: 'Ko\'p kasalliklar boshida hech qanday belgi bermaydi. Bir tashrifda qon, siydik tahlillari va UZI orqali yurak-qon tomir, jigar, buyrak, qalqonsimon bez, qand almashinuvi va gormonlaringiz holatini bilib olasiz.',
       cta: 'Check-up\'ga yozilish',
       cta2: 'Nimalar kiradi?',
-      facts: [['flask', '75 ta laboratoriya tahlili'], ['scan', '1 ta UZI tekshiruvi'], ['clock', 'Bitta tashrif, ertalab och qoringa']],
+      facts: [['flask', '75 ta laboratoriya tahlili'], ['scan', 'UZI — istalgan 2 ta soha'], ['clock', 'Bitta tashrif, ertalab och qoringa']],
       what_eyebrow: 'Nimani tekshiradi',
       what_h2: 'Asosiy tizimlar bir joyda',
       what_lead: 'Check-up 360 ko\'rsatkichlari organizmning asosiy tizimlari qanday ishlayotganini ko\'rsatadi — muammo bo\'lsa, uni erta payqashga yordam beradi.',
@@ -82,7 +82,7 @@
       list_eyebrow: 'To\'liq ro\'yxat',
       list_h2: 'Check-up 360 tarkibi',
       list_lead: 'Ayrim tahlillar (masalan, jinsiy gormonlar, spermogramma, surtma) jinsingizga qarab belgilanadi — operatorimiz yozilishda aytib beradi.',
-      list_total: '75 ta tahlil + 1 ta UZI + onko-tekshiruv — 890 000 so\'m',
+      list_total: '75 ta tahlil + 2 sohaga UZI + onko-tekshiruv — 890 000 so\'m',
       n_items: 'ta',
       who_eyebrow: 'Kimga',
       who_h2: 'Kimlarga ayniqsa foydali',
@@ -103,7 +103,7 @@
       ],
       price_t: 'VIAMED Check-up 360',
       sum: 'so\'m',
-      price_items: ['75 ta laboratoriya tahlili', '1 ta UZI tekshiruvi', 'Onko-tekshiruv: onkogenetik test va RAE', 'Hammasi bitta tashrifda'],
+      price_items: ['75 ta laboratoriya tahlili', 'UZI — o\'zingiz tanlagan 2 ta soha', 'Onko-tekshiruv: onkogenetik test va RAE', 'Hammasi bitta tashrifda'],
       faq_eyebrow: 'Savollar',
       faq_h2: 'Ko\'p beriladigan savollar',
       faq: [
@@ -115,7 +115,7 @@
       ],
       form_h2: 'Check-up 360 ga yoziling',
       form_lead: 'Ism va telefoningizni qoldiring — operatorimiz qo\'ng\'iroq qilib, qulay vaqtni kelishadi.',
-      form_points: [['check', '75 ta tahlil + 1 UZI + onko-tekshiruv'], ['check', 'Bitta tashrifda'], ['check', 'Toshkent, Yunusobod tumani']],
+      form_points: [['check', '75 ta tahlil + 2 sohaga UZI + onko-tekshiruv'], ['check', 'Bitta tashrifda'], ['check', 'Toshkent, Yunusobod tumani']],
       f_name: 'Ismingiz', e_name: 'Ismingizni yozing',
       f_phone: 'Telefon raqamingiz', e_phone: 'Raqamni to\'liq yozing',
       f_problem: 'Nima sababdan tekshirilmoqchisiz? (ixtiyoriy)',
@@ -152,16 +152,16 @@
       par_gift: 'Лучший подарок родителям — внимание к их здоровью 💙',
       par_cta: 'Записать родителей',
       gallery: [['uzi', 'УЗИ — в тот же визит'], ['natija', 'Результаты покажете врачу и при необходимости продолжите']],
-      v_parents: { badge: 'Забота о родителях', h1: 'Проверьте здоровье родителей <em>вовремя</em>', sub: 'После 55 многие проблемы долго протекают незаметно. VIAMED Check-up 360: 75 анализов и 1 УЗИ за один визит — 890 000 сум.', cta: 'Записать родителей' },
+      v_parents: { badge: 'Забота о родителях', h1: 'Проверьте здоровье родителей <em>вовремя</em>', sub: 'После 55 многие проблемы долго протекают незаметно. VIAMED Check-up 360: 75 анализов, УЗИ 2 зон и онко-обследование за один визит — 890 000 сум.', cta: 'Записать родителей' },
       photo_alt: 'Жамолиддин Жалолович, VIAMED',
       doc_name: 'Жамолиддин Жалолович',
       doc_role: 'Клиника VIAMED, более 20 лет опыта',
-      badge: '75 анализов + 1 УЗИ',
+      badge: '75 анализов + УЗИ 2 зон',
       h1: 'VIAMED Check-up 360 — <em>проверьте организм</em> со всех сторон',
       sub: 'Многие болезни в начале никак себя не проявляют. За один визит анализы крови, мочи и УЗИ покажут состояние сердца и сосудов, печени, почек, щитовидной железы, обмена сахара и гормонов.',
       cta: 'Записаться на Check-up',
       cta2: 'Что входит?',
-      facts: [['flask', '75 лабораторных анализов'], ['scan', '1 УЗИ-исследование'], ['clock', 'Один визит, утром натощак']],
+      facts: [['flask', '75 лабораторных анализов'], ['scan', 'УЗИ — 2 зоны на выбор'], ['clock', 'Один визит, утром натощак']],
       what_eyebrow: 'Что проверяем',
       what_h2: 'Основные системы в одном месте',
       what_lead: 'Показатели Check-up 360 показывают, как работают основные системы организма, — и помогают вовремя заметить проблему.',
@@ -176,7 +176,7 @@
       list_eyebrow: 'Полный список',
       list_h2: 'Состав Check-up 360',
       list_lead: 'Часть анализов (например, половые гормоны, спермограмма, мазок) назначается в зависимости от пола — оператор подскажет при записи.',
-      list_total: '75 анализов + 1 УЗИ + онко-обследование — 890 000 сум',
+      list_total: '75 анализов + УЗИ 2 зон + онко-обследование — 890 000 сум',
       n_items: '',
       who_eyebrow: 'Кому',
       who_h2: 'Кому особенно полезно',
@@ -197,7 +197,7 @@
       ],
       price_t: 'VIAMED Check-up 360',
       sum: 'сум',
-      price_items: ['75 лабораторных анализов', '1 УЗИ-исследование', 'Онко-обследование: онкогенетический тест и РЭА', 'Всё за один визит'],
+      price_items: ['75 лабораторных анализов', 'УЗИ — 2 зоны на ваш выбор', 'Онко-обследование: онкогенетический тест и РЭА', 'Всё за один визит'],
       faq_eyebrow: 'Вопросы',
       faq_h2: 'Частые вопросы',
       faq: [
@@ -209,7 +209,7 @@
       ],
       form_h2: 'Запишитесь на Check-up 360',
       form_lead: 'Оставьте имя и телефон — оператор перезвонит и согласует удобное время.',
-      form_points: [['check', '75 анализов + 1 УЗИ + онко-обследование'], ['check', 'За один визит'], ['check', 'Ташкент, Юнусабадский район']],
+      form_points: [['check', '75 анализов + УЗИ 2 зон + онко-обследование'], ['check', 'За один визит'], ['check', 'Ташкент, Юнусабадский район']],
       f_name: 'Ваше имя', e_name: 'Напишите имя',
       f_phone: 'Номер телефона', e_phone: 'Введите номер полностью',
       f_problem: 'Почему хотите провериться? (необязательно)',
@@ -262,7 +262,7 @@
     $('sys-cards').innerHTML = t('sys').map(card).join('')
     $('who-cards').innerHTML = t('who').map(card).join('')
     $('groups').innerHTML = GROUPS.map(function (g) {
-      return '<details class="grp"><summary><b>' + esc(g[lang]) + '</b><small>' + g.items.length + (t('n_items') ? ' ' + t('n_items') : '') + '</small></summary><ul>' +
+      return '<details class="grp"><summary><b>' + esc(g[lang]) + '</b><small>' + (g.count ? esc(g.count[lang]) : g.items.length) + (!g.count && t('n_items') ? ' ' + t('n_items') : '') + '</small></summary><ul>' +
         g.items.map(function (x) { return '<li>' + esc(item(x)) + '</li>' }).join('') + '</ul></details>'
     }).join('')
     $('gallery').innerHTML = t('gallery').map(function (g) { return '<figure class="photo-fig"><div class="photo"><img src="img/' + g[0] + '-900.webp" alt="" loading="lazy" width="900" height="600"></div><figcaption>' + esc(g[1]) + '</figcaption></figure>' }).join('')
