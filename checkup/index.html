@@ -27,6 +27,18 @@
 @media(min-width:720px){.grp ul{columns:2;column-gap:28px}}
 .grp li{margin:3px 0;break-inside:avoid}
 .total{margin-top:18px;font-weight:700;color:var(--navy)}
+.parents{background:linear-gradient(180deg,#fff,var(--tint))}
+.par-grid{display:grid;gap:26px;align-items:center}
+@media(min-width:960px){.par-grid{grid-template-columns:1.05fr 1fr}}
+.photo{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);background:var(--tint)}
+.photo img{display:block;width:100%;height:auto}
+.par-points{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+.par-points li{display:flex;gap:10px;align-items:flex-start}
+.par-points .ic{flex:none;width:30px;height:30px;border-radius:9px;background:#fff;color:var(--blue);display:grid;place-items:center;border:1px solid var(--line)}
+.gift{margin-top:20px;padding:16px 18px;border-radius:14px;background:#fff;border-left:4px solid var(--green);font-weight:700;color:var(--navy)}
+.gallery{display:grid;gap:12px;margin-top:26px;grid-template-columns:1fr 1fr}
+.gallery figure{margin:0}.gallery figcaption{font-size:14px;color:var(--muted);margin-top:6px}
+@media(max-width:600px){.gallery{grid-template-columns:1fr}}
 .warn{margin-top:22px;background:#FFF8EC;border:1px solid #F3DDB1;border-radius:14px;padding:14px 16px;color:#7A4B00;font-size:15px}
 </style>
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init","1644724173966351");fbq("track","PageView");</script>
@@ -78,6 +90,20 @@
   </div>
 </section>
 
+<section class="who parents" id="ota-ona">
+  <div class="wrap par-grid">
+    <div class="photo"><img src="img/oila-ota-ona-900.webp" srcset="img/oila-ota-ona-900.webp 900w, img/oila-ota-ona-1400.webp 1400w" sizes="(min-width:960px) 50vw, 100vw" alt="" data-i18n-alt="par_alt" loading="lazy" width="900" height="600"></div>
+    <div>
+      <span class="eyebrow" data-i18n="par_eyebrow"></span>
+      <h2 style="margin-top:8px" data-i18n="par_h2"></h2>
+      <p class="lead" data-i18n="par_lead"></p>
+      <ul class="par-points" data-i18n-list="par_points"></ul>
+      <div class="gift" data-i18n="par_gift"></div>
+      <div class="hero-cta" style="margin-top:20px"><a class="btn btn-primary" href="#yozilish" data-i18n="par_cta"></a></div>
+    </div>
+  </div>
+</section>
+
 <section class="faq" id="royxat" style="background:var(--tint)">
   <div class="wrap" style="max-width:900px">
     <span class="eyebrow" data-i18n="list_eyebrow"></span>
@@ -93,6 +119,7 @@
     <span class="eyebrow" data-i18n="who_eyebrow"></span>
     <h2 style="margin-top:8px" data-i18n="who_h2"></h2>
     <div class="cards c3" id="who-cards"></div>
+    <div class="gallery" id="gallery"></div>
   </div>
 </section>
 
@@ -108,7 +135,7 @@
         <ul data-i18n-plain="price_items"></ul>
       </div>
     </div>
-    <div class="consult-photo"><img src="../genetik/img/jj-laptop-700.webp" srcset="../genetik/img/jj-laptop-700.webp 700w, ../genetik/img/jj-laptop-1200.webp 1200w" sizes="(min-width:960px) 45vw, 100vw" alt="" data-i18n-alt="photo_alt" loading="lazy" width="700" height="572"></div>
+    <div class="consult-photo"><img src="img/qon-olish-900.webp" srcset="img/qon-olish-900.webp 900w, img/qon-olish-1400.webp 1400w" sizes="(min-width:960px) 45vw, 100vw" alt="" data-i18n-alt="lab_alt" loading="lazy" width="900" height="600"></div>
   </div>
 </section>
 

@@ -35,10 +35,20 @@
     { uz: 'UZI', ru: 'УЗИ', items: ['1 ta UZI tekshiruvi|1 УЗИ-исследование'] }
   ]
 
-  var PROBLEM_KEYS = ['prevent', 'sugar', 'heart', 'digest', 'fatigue', 'other']
+  var PROBLEM_KEYS = ['parents', 'prevent', 'sugar', 'heart', 'digest', 'fatigue', 'other']
   var C = {
     uz: {
       meta_title: 'VIAMED Check-up 360',
+      par_alt: 'Farzandlar keksa ota-onasi bilan',
+      lab_alt: 'Hamshira tahlil uchun qon olmoqda',
+      par_eyebrow: 'Ota-onangiz uchun',
+      par_h2: '55 yoshdan keyin — yiliga bir marta to\'liq tekshiruv',
+      par_lead: 'Yosh o\'tgani sari qon bosimi, qand, yurak-qon tomir, buyrak va qalqonsimon bez bilan bog\'liq muammolar ko\'pincha sekin va sezilmay boshlanadi — bir kuni "birdan" bilinib qoladi. Muntazam tahlillar ularni erta ko\'rishga va shifokor bilan vaqtida choralar ko\'rishga yordam beradi.',
+      par_points: [['heart', 'Ota-onalar ko\'pincha "hech qayerim og\'rimayapti" deb shifokorga bormaydi — tekshiruvni siz tashkil qilib bering'], ['clock', 'Hammasi bitta tashrifda: ertalab kelib, tahlil topshirib, UZI\'dan o\'tadi'], ['users', 'Ariza qoldirganda o\'z raqamingizni yozing — qulay vaqtni siz bilan kelishamiz']],
+      par_gift: 'Ota-onangizga eng qadrli sovg\'a — sog\'lig\'iga e\'tibor 💙',
+      par_cta: 'Ota-onamni yozdirish',
+      gallery: [['uzi', 'UZI tekshiruvi — o\'sha tashrifning o\'zida'], ['natija', 'Natijalarni shifokorga ko\'rsatib, kerak bo\'lsa davom ettirasiz']],
+      v_parents: { badge: 'Ota-onangiz uchun g\'amxo\'rlik', h1: 'Ota-onangiz sog\'lig\'ini <em>vaqtida tekshirtiring</em>', sub: '55 yoshdan keyin ko\'p muammolar uzoq vaqt sezilmay kechadi. VIAMED Check-up 360: 75 ta tahlil va 1 ta UZI bitta tashrifda — 890 000 so\'m.', cta: 'Ota-onamni yozdirish' },
       photo_alt: 'Jamoliddin Jalolovich, VIAMED',
       doc_name: 'Jamoliddin Jalolovich',
       doc_role: 'VIAMED klinikasi, 20 yildan ortiq tajriba',
@@ -99,7 +109,7 @@
       f_name: 'Ismingiz', e_name: 'Ismingizni yozing',
       f_phone: 'Telefon raqamingiz', e_phone: 'Raqamni to\'liq yozing',
       f_problem: 'Nima sababdan tekshirilmoqchisiz? (ixtiyoriy)',
-      problems: ['Profilaktika', 'Qand, diabet', 'Yurak, bosim', 'Oshqozon-ichak, jigar', 'Holsizlik, charchoq', 'Boshqa'],
+      problems: ['Ota-onam uchun (55+)', 'Profilaktika', 'Qand, diabet', 'Yurak, bosim', 'Oshqozon-ichak, jigar', 'Holsizlik, charchoq', 'Boshqa'],
       f_submit: 'Yozilish', f_sending: 'Yuborilmoqda…',
       f_note: 'Ma\'lumotlaringiz faqat qabulga yozish uchun ishlatiladi.',
       e_send: 'Yuborib bo\'lmadi. Iltimos, qayta urinib ko\'ring yoki qo\'ng\'iroq qiling.',
@@ -114,6 +124,16 @@
     },
     ru: {
       meta_title: 'VIAMED Check-up 360',
+      par_alt: 'Взрослые дети с пожилыми родителями',
+      lab_alt: 'Медсестра берёт кровь на анализ',
+      par_eyebrow: 'Для ваших родителей',
+      par_h2: 'После 55 — полная проверка раз в год',
+      par_lead: 'С возрастом проблемы с давлением, сахаром, сердцем и сосудами, почками и щитовидной железой часто начинаются медленно и незаметно — а потом проявляются «вдруг». Регулярные анализы помогают увидеть их рано и вовремя принять меры вместе с врачом.',
+      par_points: [['heart', 'Родители часто не идут к врачу, потому что «ничего не болит» — организуйте проверку сами'], ['clock', 'Всё за один визит: утром приходят, сдают анализы и проходят УЗИ'], ['users', 'При записи оставьте свой номер — согласуем удобное время с вами']],
+      par_gift: 'Лучший подарок родителям — внимание к их здоровью 💙',
+      par_cta: 'Записать родителей',
+      gallery: [['uzi', 'УЗИ — в тот же визит'], ['natija', 'Результаты покажете врачу и при необходимости продолжите']],
+      v_parents: { badge: 'Забота о родителях', h1: 'Проверьте здоровье родителей <em>вовремя</em>', sub: 'После 55 многие проблемы долго протекают незаметно. VIAMED Check-up 360: 75 анализов и 1 УЗИ за один визит — 890 000 сум.', cta: 'Записать родителей' },
       photo_alt: 'Жамолиддин Жалолович, VIAMED',
       doc_name: 'Жамолиддин Жалолович',
       doc_role: 'Клиника VIAMED, более 20 лет опыта',
@@ -174,7 +194,7 @@
       f_name: 'Ваше имя', e_name: 'Напишите имя',
       f_phone: 'Номер телефона', e_phone: 'Введите номер полностью',
       f_problem: 'Почему хотите провериться? (необязательно)',
-      problems: ['Профилактика', 'Сахар, диабет', 'Сердце, давление', 'ЖКТ, печень', 'Слабость, усталость', 'Другое'],
+      problems: ['Для родителей 55+', 'Профилактика', 'Сахар, диабет', 'Сердце, давление', 'ЖКТ, печень', 'Слабость, усталость', 'Другое'],
       f_submit: 'Записаться', f_sending: 'Отправляем…',
       f_note: 'Ваши данные используются только для записи на приём.',
       e_send: 'Не удалось отправить. Попробуйте ещё раз или позвоните нам.',
@@ -198,8 +218,12 @@
     campaign: (params.get('utm_campaign') || '').slice(0, 80),
     content: (params.get('utm_content') || '').slice(0, 80)
   }
+  var parentsMode = params.get('v') === 'ota-ona' || /^oa_/.test(utm.content)
   var sentName = ''
-  function t(k) { var v = C[lang][k]; return v == null ? C.uz[k] : v }
+  function t(k) {
+    if (parentsMode && /^(badge|h1|sub|cta)$/.test(k)) return C[lang].v_parents[k]
+    var v = C[lang][k]; return v == null ? C.uz[k] : v
+  }
   function item(s) { var p = s.split('|'); return p.length > 1 ? (lang === 'ru' ? p[1] : p[0]) : s }
 
   function render() {
@@ -222,6 +246,7 @@
       return '<details class="grp"><summary><b>' + esc(g[lang]) + '</b><small>' + g.items.length + (t('n_items') ? ' ' + t('n_items') : '') + '</small></summary><ul>' +
         g.items.map(function (x) { return '<li>' + esc(item(x)) + '</li>' }).join('') + '</ul></details>'
     }).join('')
+    $('gallery').innerHTML = t('gallery').map(function (g) { return '<figure class="photo-fig"><div class="photo"><img src="img/' + g[0] + '-900.webp" alt="" loading="lazy" width="900" height="600"></div><figcaption>' + esc(g[1]) + '</figcaption></figure>' }).join('')
     $('steps').innerHTML = t('steps').map(function (s) { return '<li><b>' + esc(s[0]) + '</b><span>' + esc(s[1]) + '</span></li>' }).join('')
     $('faq').innerHTML = t('faq').map(function (f) { return '<details><summary>' + esc(f[0]) + '</summary><p>' + esc(f[1]) + '</p></details>' }).join('')
     var chips = $('problem-chips'), cur = (chips.querySelector('input:checked') || {}).value
@@ -278,4 +303,8 @@
     new IntersectionObserver(function (es) { formSeen = es[0].isIntersecting; upd() }, { threshold: .15 }).observe($('yozilish'))
   }
   render()
+  if (parentsMode) {
+    var cur = document.querySelector('#problem-chips input[value=parents]'); if (cur) cur.checked = true
+    var sec = $('ota-ona'), nima = $('nima'); if (sec && nima) nima.parentNode.insertBefore(sec, nima)
+  }
 })()
