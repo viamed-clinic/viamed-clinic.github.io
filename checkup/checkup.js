@@ -36,6 +36,7 @@
   ]
 
   var SLOTS = ['08–09', '09–10', '10–11', '11–12']
+  var RECIPIENT_KEYS = ['mother', 'father', 'both']
   var PROBLEM_KEYS = ['parents', 'prevent', 'sugar', 'heart', 'digest', 'fatigue', 'other']
   var C = {
     uz: {
@@ -58,6 +59,20 @@
       par_gift: 'Ota-onangizga eng qadrli sovg\'a — sog\'lig\'iga e\'tibor 💙',
       par_cta: 'Ota-onamni yozdirish',
       gallery: [['uzi', 'UZI tekshiruvi — o\'sha tashrifning o\'zida'], ['natija', 'Natijalarni shifokorga ko\'rsatib, kerak bo\'lsa davom ettirasiz']],
+      // «Ota-onaga sovg'a» kampaniyasi (?v=sovga yoki utm_content sv_*). Onko va UZI — «narx ichida» (bepul qo'shimcha EMAS)
+      v_gift: {
+        badge: '🎁 Yangi yil sovg\'asi', h1: 'Ota-onangizga eng yaxshi sovg\'a — <em>sog\'lig\'ini tekshirtirish</em>',
+        sub: 'Bu yil sayohat emas — g\'amxo\'rlik sovg\'a qiling. VIAMED Check-up 360: 75 ta tahlil, 2 sohaga UZI va onko-tekshiruv bitta tashrifda. Hammasi narx ichida — 4 900 000 so\'m. Sovg\'a sertifikati sifatida ham rasmiylashtiramiz.',
+        cta: 'Ota-onamga sovg\'a qilish', par_eyebrow: 'Sovg\'a', par_h2: 'Ota-onangiz uchun eng qadrli sovg\'a — sog\'lig\'iga e\'tibor',
+        par_cta: 'Ota-onamga sovg\'a qilish', form_h2: 'Ota-onangizga Check-up 360 sovg\'a qiling',
+        form_lead: 'O\'z ismingiz va raqamingizni qoldiring — operatorimiz siz bilan ota-onangiz uchun qulay kunni kelishadi va sertifikat haqida aytib beradi.',
+        f_date: 'Ota-onangiz qaysi kuni kela oladi? (ixtiyoriy)'
+      },
+      v_gift2: { badge: '💙 Ota-onamiz uchun', h1: 'Ota-onamiz uzoq yillar <em>yonimizda sog\' bo\'lishini</em> istaymiz', sub: 'Yiliga bir marta check-up — g\'amxo\'rlikning eng oddiy yo\'li. VIAMED Check-up 360: 75 ta tahlil, 2 sohaga UZI va onko-tekshiruv bitta tashrifda. Hammasi narx ichida — 4 900 000 so\'m.', cta: 'Ota-onamni yozdirish', par_cta: 'Ota-onamni yozdirish' },
+      f_recipient: 'Kim uchun?', recipients: ['Onam uchun', 'Otam uchun', 'Ikkalasi uchun'],
+      recipient_hint: 'Ikkalasi uchun — har biriga alohida Check-up 360 (har biri 4 900 000 so\'m).',
+      f_gift: '🎁 Sovg\'a sertifikati sifatida rasmiylashtirmoqchiman',
+      gift_faq: ['Sovg\'a sertifikati qanday beriladi?', 'Ariza qoldirsangiz, operatorimiz qo\'ng\'iroq qilib, sertifikatni qanday olish va to\'lov tartibini tushuntiradi. Ota-onangiz o\'zlariga qulay kuni kelishadi.'],
       v_parents: { badge: 'Ota-onangiz uchun g\'amxo\'rlik', h1: 'Ota-onangiz sog\'lig\'ini <em>vaqtida tekshirtiring</em>', sub: '55 yoshdan keyin ko\'p muammolar uzoq vaqt sezilmay kechadi. VIAMED Check-up 360: 75 ta tahlil, 2 sohaga UZI va onko-tekshiruv bitta tashrifda — 4 900 000 so\'m.', cta: 'Ota-onamni yozdirish' },
       photo_alt: 'Jamoliddin Jalolovich, VIAMED',
       doc_name: 'Jamoliddin Jalolovich',
@@ -152,6 +167,19 @@
       par_gift: 'Лучший подарок родителям — внимание к их здоровью 💙',
       par_cta: 'Записать родителей',
       gallery: [['uzi', 'УЗИ — в тот же визит'], ['natija', 'Результаты покажете врачу и при необходимости продолжите']],
+      v_gift: {
+        badge: '🎁 Новогодний подарок', h1: 'Лучший подарок родителям — <em>проверка здоровья</em>',
+        sub: 'В этом году не путешествие, а забота. VIAMED Check-up 360: 75 анализов, УЗИ 2 зон и онко-обследование за один визит. Всё входит в стоимость — 4 900 000 сум. Можно оформить подарочным сертификатом.',
+        cta: 'Подарить родителям', par_eyebrow: 'Подарок', par_h2: 'Самый ценный подарок родителям — внимание к их здоровью',
+        par_cta: 'Подарить родителям', form_h2: 'Подарите родителям Check-up 360',
+        form_lead: 'Оставьте своё имя и номер — оператор согласует с вами удобный день для родителей и расскажет о сертификате.',
+        f_date: 'В какой день родители смогут прийти? (необязательно)'
+      },
+      v_gift2: { badge: '💙 Для наших родителей', h1: 'Мы хотим, чтобы родители <em>долгие годы были рядом и здоровы</em>', sub: 'Check-up раз в год — самый простой способ заботы. VIAMED Check-up 360: 75 анализов, УЗИ 2 зон и онко-обследование за один визит. Всё входит в стоимость — 4 900 000 сум.', cta: 'Записать родителей', par_cta: 'Записать родителей' },
+      f_recipient: 'Для кого?', recipients: ['Для мамы', 'Для папы', 'Для обоих'],
+      recipient_hint: 'Для обоих — отдельный Check-up 360 каждому (4 900 000 сум за каждого).',
+      f_gift: '🎁 Хочу оформить как подарочный сертификат',
+      gift_faq: ['Как оформить подарочный сертификат?', 'Оставьте заявку — оператор перезвонит и расскажет, как получить сертификат и как оплатить. Родители придут в удобный для них день.'],
       v_parents: { badge: 'Забота о родителях', h1: 'Проверьте здоровье родителей <em>вовремя</em>', sub: 'После 55 многие проблемы долго протекают незаметно. VIAMED Check-up 360: 75 анализов, УЗИ 2 зон и онко-обследование за один визит — 4 900 000 сум.', cta: 'Записать родителей' },
       photo_alt: 'Жамолиддин Жалолович, VIAMED',
       doc_name: 'Жамолиддин Жалолович',
@@ -238,8 +266,13 @@
     content: (params.get('utm_content') || '').slice(0, 80)
   }
   var parentsMode = params.get('v') === 'ota-ona' || /^oa_/.test(utm.content)
+  var giftMode = params.get('v') === 'sovga' || /^sv_/.test(utm.content)
+  var gift2 = giftMode && /g2/.test(utm.content)
   var sentName = ''
   function t(k) {
+    if (gift2 && C[lang].v_gift2[k] != null) return C[lang].v_gift2[k]
+    if (giftMode && C[lang].v_gift[k] != null) return C[lang].v_gift[k]
+    if (k === 'faq' && giftMode) return [C[lang].gift_faq].concat(C[lang].faq)
     if (parentsMode && /^(badge|h1|sub|cta)$/.test(k)) return C[lang].v_parents[k]
     var v = C[lang][k]; return v == null ? C.uz[k] : v
   }
@@ -278,6 +311,10 @@
     ds.innerHTML = opts
     var sc = $('slot-chips'), scur = (sc.querySelector('input:checked') || {}).value
     sc.innerHTML = SLOTS.map(function (k) { return '<label class="chip"><input type="radio" name="slot" value="' + k + '"' + (k === scur ? ' checked' : '') + '><span>' + k.replace('–', ':00–') + ':00</span></label>' }).join('')
+    var rc = $('recipient-chips'), rcur = (rc.querySelector('input:checked') || {}).value
+    rc.innerHTML = RECIPIENT_KEYS.map(function (k, i) {
+      return '<label class="chip"><input type="radio" name="recipient" value="' + k + '"' + (k === rcur ? ' checked' : '') + '><span>' + esc(t('recipients')[i]) + '</span></label>'
+    }).join('')
     var chips = $('problem-chips'), cur = (chips.querySelector('input:checked') || {}).value
     chips.innerHTML = PROBLEM_KEYS.map(function (k, i) {
       return '<label class="chip"><input type="radio" name="problem" value="' + k + '"' + (k === cur ? ' checked' : '') + '><span>' + esc(t('problems')[i]) + '</span></label>'
@@ -310,6 +347,8 @@
       body: JSON.stringify({
         name: name, phone: '+998' + d, plan: 'checkup',
         problem: (form.querySelector('input[name=problem]:checked') || {}).value || '',
+        recipient: (form.querySelector('input[name=recipient]:checked') || {}).value || '',
+        gift: !$('f-gift').hidden && $('gift').checked,
         date: $('date').value, slot: (form.querySelector('input[name=slot]:checked') || {}).value || '',
         source: utm.source, campaign: utm.campaign, content: utm.content, website: form.website.value
       })
@@ -333,7 +372,15 @@
     new IntersectionObserver(function (es) { formSeen = es[0].isIntersecting; upd() }, { threshold: .15 }).observe($('yozilish'))
   }
   render()
-  if (parentsMode) {
+  if (parentsMode || giftMode) {
+    $('f-recipient').hidden = false
+    $('f-gift').hidden = false
+  }
+  if (giftMode) {
+    var pi = $('par-img'), pn = gift2 ? 'dasturxon' : 'sovga-konvert'
+    if (pi) { pi.src = 'img/' + pn + '-900.webp'; pi.srcset = 'img/' + pn + '-900.webp 900w, img/' + pn + '-1400.webp 1400w' }
+  }
+  if (parentsMode || giftMode) {
     var cur = document.querySelector('#problem-chips input[value=parents]'); if (cur) cur.checked = true
     var sec = $('ota-ona'), nima = $('nima'); if (sec && nima) nima.parentNode.insertBefore(sec, nima)
   }
