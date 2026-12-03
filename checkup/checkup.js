@@ -379,6 +379,10 @@
   if (giftMode) {
     var pi = $('par-img'), pn = gift2 ? 'dasturxon' : 'sovga-konvert'
     if (pi) { pi.src = 'img/' + pn + '-900.webp'; pi.srcset = 'img/' + pn + '-900.webp 900w, img/' + pn + '-1400.webp 1400w' }
+    // Sovg'a reklamasida hero'da shifokor emas, oilaviy sovg'a rasmi (CEO, 2026-12-03)
+    var hp = document.querySelector('.hero-photo picture'), hn = document.querySelector('.hero-name')
+    if (hp) hp.outerHTML = '<img src="img/' + pn + '-v-900.webp" srcset="img/' + pn + '-v-600.webp 600w, img/' + pn + '-v-900.webp 900w" sizes="(min-width:960px) 50vw, 100vw" alt="" width="900" height="1612" style="object-position:50% 30%">'
+    if (hn) hn.hidden = true
   }
   if (parentsMode || giftMode) {
     var cur = document.querySelector('#problem-chips input[value=parents]'); if (cur) cur.checked = true
